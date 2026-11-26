@@ -16,7 +16,7 @@
 
     </div>
     <script>
-        const TESTMODE = true
+        const TESTMODE = false
         const WPSITENAME = "hobbierecs"
         const WPSITENUMBER = "246259228"
 
@@ -39,7 +39,7 @@
             }
            }
            async function loadPosts(){
-                const url = TESTMODE ? `wp_posts.json` : `https://public-api.wordpress.com/rest/v1.1/sites/${WPSITENEUMBER}/posts/`
+                const url = TESTMODE ? `wp_posts.json` : `https://public-api.wordpress.com/rest/v1.1/sites/${WPSITENUMBER}/posts/`
                 try{
                     const postaukset = await fetchJSON(url, 1000)
                     renderPosts(postaukset)
