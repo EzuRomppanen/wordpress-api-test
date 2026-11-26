@@ -5,8 +5,8 @@
     box-sizing: border-box;
 }
 h1{
-
     text-align: center;
+    color: rgb(209, 214, 214);
 }
 
 body {
@@ -44,7 +44,7 @@ header::before{
 
 }
 footer{
-    background-color: rgb(230, 119, 119);
+    background-color: rgb(238, 191, 191);
     color: rgb(255, 255, 255);
     text-align: center;
     padding: 1em;
@@ -54,4 +54,4 @@ footer a, footer a:visited[
     color: white;
 
 
-]
+}
